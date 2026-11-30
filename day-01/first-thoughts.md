@@ -1,0 +1,1 @@
+Healthcare interoperability means that different healthcare systems can share information and use it correctly. For example, when a lab sends a test result to a clinic, the clinic’s system should recognize which test was performed, the result, and its units. I want to learn how standards like HL7 FHIR make it easier for these systems to exchange information.
